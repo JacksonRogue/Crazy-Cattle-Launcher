@@ -1,4 +1,4 @@
-```html
+```html id="cw57x9"
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -10,16 +10,26 @@
     body {
       margin: 0;
       height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
       background: #111;
       font-family: Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    h1 {
+      color: white;
+      font-size: 48px;
+      letter-spacing: 2px;
+      position: absolute;
+      top: 60px;
+      left: 50%;
+      transform: translateX(-50%);
     }
 
     .container {
+      height: 100vh;
       display: flex;
-      flex-direction: row;
+      justify-content: center;
+      align-items: center;
       gap: 20px;
     }
 
@@ -42,6 +52,8 @@
   </style>
 </head>
 <body>
+
+  <h1>Crazy Launcher</h1>
 
   <div class="container">
     <button onclick="window.location.href='https://google.com'">
